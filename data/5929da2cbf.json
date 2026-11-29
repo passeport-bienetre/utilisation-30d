@@ -1,0 +1,53 @@
+{
+  "carte": "35772",
+  "name": "Leyla",
+  "last_visit": {
+    "etab_name": "Le Mirador Resort & Spa",
+    "etab_slug": "le-mirador-resort-spa",
+    "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/le-mirador-resort-spa.jpg",
+    "etab_url_public": "https://www.bodypass.ch/etablissements/le-mirador-resort-spa/",
+    "canton": "Vaud",
+    "visites": 2198,
+    "note": "4.5/5",
+    "blurb": "Perché sur les hauteurs du Mont-Pèlerin, vue panoramique sur le lac et les Alpes. Le Givenchy Spa et un parcours sensoriel.",
+    "date_iso": "2026-10-30",
+    "date_pretty": "le 30 octobre"
+  },
+  "top_category": "Future Maman",
+  "top_canton": "Valais",
+  "suggestions": [
+    {
+      "etab_name": "Chandolin Boutique Hôtel",
+      "etab_slug": "chandolin-boutique-hotel",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/chandolin-boutique-hotel.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/chandolin-boutique-hotel/",
+      "canton": "Valais",
+      "visites": 177,
+      "note": "5/5",
+      "blurb": "L'Altitude Wellness du Chandolin Boutique Hotel, à 2000m d'altitude. Hammam, sauna, baie vitrée panoramique et soins signature Belle Luce en sommet valaisan.",
+      "reason": "Nous pensons que vous allez aimer"
+    },
+    {
+      "etab_name": "Hostellerie du Pas de l'Ours",
+      "etab_slug": "hostellerie-du-pas-de-lours",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/hostellerie-du-pas-de-lours.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/hostellerie-du-pas-de-lours/",
+      "canton": "Valais",
+      "visites": 112,
+      "note": "4/5",
+      "blurb": "Le spa de l'Hostellerie du Pas-de-l'Ours à Crans-Montana. Soins visage Hormeta, soins corps Phytomer et atmosphère relaxante avec la personnalisation au cœur du geste.",
+      "reason": "À découvrir dans le canton de Valais"
+    },
+    {
+      "etab_name": "CLARINS BOUTIQUE & SKIN SPA VEVEY",
+      "etab_slug": "boutique-skin-spa-clarins-vevey",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/boutique-skin-spa-clarins-vevey.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/boutique-skin-spa-clarins-vevey/",
+      "canton": null,
+      "visites": 8,
+      "note": "5/5",
+      "blurb": null,
+      "reason": "Nouveau partenaire du réseau"
+    }
+  ]
+}
