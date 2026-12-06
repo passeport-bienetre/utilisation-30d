@@ -2,51 +2,51 @@
   "carte": "30622",
   "name": "magali",
   "last_visit": {
-    "etab_name": "Vogue La Coiffure",
-    "etab_slug": "vogue-la-coiffure",
-    "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/vogue-la-coiffure.jpg",
-    "etab_url_public": "https://www.bodypass.ch/etablissements/vogue-la-coiffure/",
-    "canton": null,
-    "visites": 89,
-    "note": "4.5/5",
-    "blurb": "Vogue La Coiffure. Écoute attentive et conseil personnalisé, pour une coiffure pensée comme une véritable pause.",
-    "date_iso": "2026-08-31",
-    "date_pretty": "le 31 août"
+    "etab_name": "Arte Beauty Lutry",
+    "etab_slug": "arte-beauty-lutry",
+    "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/arte-beauty-lutry.jpg",
+    "etab_url_public": "https://www.bodypass.ch/etablissements/arte-beauty-lutry/",
+    "canton": "Vaud",
+    "visites": 1196,
+    "note": "4/5",
+    "blurb": "L'antenne Arte Beauty à Lutry. Mêmes marques de référence (OPI, LPG, Kérastase, Fillmed) en version riveraine du Léman.",
+    "date_iso": "2026-11-06",
+    "date_pretty": "le 6 novembre"
   },
-  "top_category": "Coiffeur",
-  "top_canton": null,
+  "top_category": "Soins Hommes",
+  "top_canton": "Fribourg",
   "suggestions": [
+    {
+      "etab_name": "CLINIQUE MATIGNON FRIBOURG",
+      "etab_slug": "les-cliniques-matignon/fribourg",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/les-cliniques-matignon--fribourg.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/les-cliniques-matignon/fribourg/",
+      "canton": "Fribourg",
+      "visites": 0,
+      "note": null,
+      "blurb": "La clinique Matignon Fribourg, leader suisse en médecine esthétique non-invasive. Dermatologie, médecine esthétique et chirurgie plastique sous un même toit.",
+      "reason": "Nous pensons que vous allez aimer"
+    },
     {
       "etab_name": "1er Acte Coiffure",
       "etab_slug": "1er-acte-coiffure",
       "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/1er-acte-coiffure.jpg",
       "etab_url_public": "https://www.bodypass.ch/etablissements/1er-acte-coiffure/",
       "canton": "Vaud",
-      "visites": 739,
+      "visites": 762,
       "note": "5/5",
       "blurb": "Au cœur de Lausanne, le salon contemporain de Roberto et son équipe joue la tendance, le savoir-faire et le conseil sur-mesure, entre détente et identité.",
-      "reason": "Nous pensons que vous allez aimer"
+      "reason": "À découvrir dans le canton de Vaud"
     },
     {
-      "etab_name": "ALEX COIFFURE SARL",
-      "etab_slug": "a-lex-coiffure-3",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/a-lex-coiffure-3.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/a-lex-coiffure-3/",
-      "canton": "Fribourg",
-      "visites": 78,
+      "etab_name": "CLARINS BOUTIQUE & SKIN SPA VEVEY",
+      "etab_slug": "boutique-skin-spa-clarins-vevey",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/boutique-skin-spa-clarins-vevey.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/boutique-skin-spa-clarins-vevey/",
+      "canton": null,
+      "visites": 9,
       "note": "5/5",
-      "blurb": "Le salon fribourgeois d'Alexandra Rody-Geinoz, repris en 1998. Espace Détente Touch Therapy, massage de la tête et équipe formée à Paris prolongent la coiffure d'un moment de pause.",
-      "reason": "À découvrir dans le canton de Fribourg"
-    },
-    {
-      "etab_name": "CHALET ROYALP HÔTEL & SPA",
-      "etab_slug": "chalet-royalp-hotel-spa",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/chalet-royalp-hotel-spa.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/chalet-royalp-hotel-spa/",
-      "canton": "Vaud",
-      "visites": null,
-      "note": null,
-      "blurb": "Le Spa by RoyAlp dans les alpes vaudoises. 1200 m², 6 cabines dont une suite duo, terrasse extérieure, soins Cellcosmet et Cinq Mondes : la cure d'oxygène signée.",
+      "blurb": null,
       "reason": "Nouveau partenaire du réseau"
     }
   ]
