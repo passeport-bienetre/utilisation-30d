@@ -2,16 +2,16 @@
   "carte": "34741",
   "name": "Tania",
   "last_visit": {
-    "etab_name": "Naïda Massothérapie",
-    "etab_slug": "naida-massotherapie",
-    "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/naida-massotherapie.jpg",
-    "etab_url_public": "https://www.bodypass.ch/etablissements/naida-massotherapie/",
+    "etab_name": "Odyssée Santé & Beauté",
+    "etab_slug": "odyssee-sante-beaute",
+    "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/odyssee-sante-beaute.jpg",
+    "etab_url_public": "https://www.bodypass.ch/etablissements/odyssee-sante-beaute/",
     "canton": "Vaud",
-    "visites": 38,
-    "note": "5/5",
-    "blurb": "Naïda Borgeat, massothérapeute. Massage classique, drainage lymphatique, Sculpt&Flow, ventouses : des techniques manuelles ajustées à chaque besoin.",
-    "date_iso": "2026-06-23",
-    "date_pretty": "le 23 juin"
+    "visites": 202,
+    "note": "4.5/5",
+    "blurb": "Odyssée Santé, spa moderne tout confort. Soins corps et visage haut de gamme, équipement dernière génération et solutions minceur éprouvées : la palette complète sous un toit.",
+    "date_iso": "2026-11-07",
+    "date_pretty": "le 7 novembre"
   },
   "top_category": "Soins Hommes",
   "top_canton": "Vaud",
@@ -22,7 +22,7 @@
       "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/1er-acte-coiffure.jpg",
       "etab_url_public": "https://www.bodypass.ch/etablissements/1er-acte-coiffure/",
       "canton": "Vaud",
-      "visites": 723,
+      "visites": 762,
       "note": "5/5",
       "blurb": "Au cœur de Lausanne, le salon contemporain de Roberto et son équipe joue la tendance, le savoir-faire et le conseil sur-mesure, entre détente et identité.",
       "reason": "Nous pensons que vous allez aimer"
@@ -33,20 +33,20 @@
       "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/atmosphair.jpg",
       "etab_url_public": "https://www.bodypass.ch/etablissements/atmosphair/",
       "canton": "Vaud",
-      "visites": 179,
+      "visites": 187,
       "note": "5/5",
       "blurb": "Le salon de Pully, calme et lumineux entre verdure et coteaux. Conseil personnalisé femmes et hommes, équipe en formation continue : la technique discrète.",
       "reason": "À découvrir dans le canton de Vaud"
     },
     {
-      "etab_name": "CHANDOLIN BOUTIQUE HÔTEL",
-      "etab_slug": "chandolin-boutique-hotel",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/chandolin-boutique-hotel.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/chandolin-boutique-hotel/",
+      "etab_name": "CLARINS BOUTIQUE & SKIN SPA VEVEY",
+      "etab_slug": "boutique-skin-spa-clarins-vevey",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/boutique-skin-spa-clarins-vevey.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/boutique-skin-spa-clarins-vevey/",
       "canton": null,
-      "visites": null,
-      "note": null,
-      "blurb": "L'Altitude Wellness du Chandolin Boutique Hotel, à 2000m d'altitude. Hammam, sauna, baie vitrée panoramique et soins signature Belle Luce en sommet valaisan.",
+      "visites": 9,
+      "note": "5/5",
+      "blurb": null,
       "reason": "Nouveau partenaire du réseau"
     }
   ]
