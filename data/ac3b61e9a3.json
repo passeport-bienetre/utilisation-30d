@@ -1,0 +1,53 @@
+{
+  "carte": "38991",
+  "name": "Raphaël",
+  "last_visit": {
+    "etab_name": "Vogue La Coiffure",
+    "etab_slug": "vogue-la-coiffure",
+    "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/vogue-la-coiffure.jpg",
+    "etab_url_public": "https://www.bodypass.ch/etablissements/vogue-la-coiffure/",
+    "canton": null,
+    "visites": 98,
+    "note": "4.5/5",
+    "blurb": "Vogue La Coiffure. Écoute attentive et conseil personnalisé, pour une coiffure pensée comme une véritable pause.",
+    "date_iso": "2026-11-14",
+    "date_pretty": "le 14 novembre"
+  },
+  "top_category": "Vevey Montreux",
+  "top_canton": "Vaud",
+  "suggestions": [
+    {
+      "etab_name": "Grand Hôtel du Lac",
+      "etab_slug": "grand-hotel-du-lac",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/grand-hotel-du-lac.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/grand-hotel-du-lac/",
+      "canton": "Vaud",
+      "visites": 613,
+      "note": "5/5",
+      "blurb": "Le Grand Hôtel du Lac à Vevey, sur les rives du Léman aux portes de Lavaux. SPA Valmont au 2e étage : welcome suite, 3 cabines, hammam et sauna face au lac.",
+      "reason": "Nous pensons que vous allez aimer"
+    },
+    {
+      "etab_name": "Institut Sirène",
+      "etab_slug": "institut-sirene",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/institut-sirene.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/institut-sirene/",
+      "canton": "Vaud",
+      "visites": 104,
+      "note": "5/5",
+      "blurb": "Le centre Sirène, soins haute gamme avec produits Decléor et aromathérapies. Une atmosphère reposante au service d'une philosophie : l'esthétique comme art.",
+      "reason": "À découvrir dans le canton de Vaud"
+    },
+    {
+      "etab_name": "CLARINS BOUTIQUE & SKIN SPA VEVEY",
+      "etab_slug": "boutique-skin-spa-clarins-vevey",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/boutique-skin-spa-clarins-vevey.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/boutique-skin-spa-clarins-vevey/",
+      "canton": null,
+      "visites": 14,
+      "note": "5/5",
+      "blurb": null,
+      "reason": "Nouveau partenaire du réseau"
+    }
+  ]
+}
