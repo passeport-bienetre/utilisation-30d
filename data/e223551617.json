@@ -2,40 +2,40 @@
   "carte": "36525",
   "name": "Louise",
   "last_visit": {
-    "etab_name": "Flocoon Spa Cinq Mondes",
-    "etab_slug": "flocoon-spa-cinq-mondes",
-    "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/flocoon-spa-cinq-mondes.jpg",
-    "etab_url_public": "https://www.bodypass.ch/etablissements/flocoon-spa-cinq-mondes/",
+    "etab_name": "Experimental Chalet",
+    "etab_slug": "experimental-chalet",
+    "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/experimental-chalet.jpg",
+    "etab_url_public": "https://www.bodypass.ch/etablissements/experimental-chalet/",
     "canton": "Valais",
-    "visites": 371,
-    "note": "5/5",
-    "blurb": "Le Spa Flocoon by Cinq Mondes à Crans Montana, 700 m² au cœur du Sport Club Residences. Piscine 15m chauffée, hammam, sauna et trois salles de soin dont une duo. L'évasion alpine grand format.",
-    "date_iso": "2026-10-18",
-    "date_pretty": "le 18 octobre"
+    "visites": 111,
+    "note": "4.5/5",
+    "blurb": "Le premier spa de l'Experimental Group à Verbier, en collaboration avec Biologique Recherche. 3 cabines, hammam, sauna, jacuzzi et bain froid au premier étage : la pointe parisienne au cœur des Alpes.",
+    "date_iso": "2026-11-21",
+    "date_pretty": "le 21 novembre"
   },
   "top_category": "Soins du Visage",
   "top_canton": "Genève",
   "suggestions": [
-    {
-      "etab_name": "BEAUTY B",
-      "etab_slug": "bv-institut",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/bv-institut.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/bv-institut/",
-      "canton": "Genève",
-      "visites": 152,
-      "note": "5/5",
-      "blurb": "L'experte de l'épilation au fil à Carouge, formée au Maroc, en Malaisie et aux Émirats. Rehaussement de cils, sourcils, la Passion du Regard : la précision à l'œil.",
-      "reason": "Nous pensons que vous allez aimer"
-    },
     {
       "etab_name": "CLINIQUE LA JOUVENCE GENÈVE",
       "etab_slug": "clinique-la-jouvence-geneve",
       "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/clinique-la-jouvence-geneve.jpg",
       "etab_url_public": "https://www.bodypass.ch/etablissements/clinique-la-jouvence-geneve/",
       "canton": "Genève",
-      "visites": 15,
+      "visites": 21,
       "note": "5/5",
       "blurb": "La Clinique La Jouvence à Genève. Approche personnalisée selon chaque type de peau, conseils sur-mesure : la médecine esthétique à l'écoute.",
+      "reason": "Nous pensons que vous allez aimer"
+    },
+    {
+      "etab_name": "FLEUR D’EPIDERME",
+      "etab_slug": "fleur-depiderme",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/fleur-depiderme.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/fleur-depiderme/",
+      "canton": "Genève",
+      "visites": 138,
+      "note": "5/5",
+      "blurb": "La maison de beauté A Fleur d'Épiderme, spécialiste soins de la peau et épilation définitive. Technicité médicale et douceur esthétique, sans compromis sur le résultat.",
       "reason": "À découvrir dans le canton de Genève"
     },
     {
@@ -44,7 +44,7 @@
       "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/boutique-skin-spa-clarins-vevey.jpg",
       "etab_url_public": "https://www.bodypass.ch/etablissements/boutique-skin-spa-clarins-vevey/",
       "canton": null,
-      "visites": 3,
+      "visites": 14,
       "note": "5/5",
       "blurb": null,
       "reason": "Nouveau partenaire du réseau"
