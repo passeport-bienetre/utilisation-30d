@@ -2,40 +2,40 @@
   "carte": "35051",
   "name": "Lucia",
   "last_visit": {
-    "etab_name": "Hôtel & Spa Le National",
-    "etab_slug": "hotel-spa-le-national",
-    "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/hotel-spa-le-national.jpg",
-    "etab_url_public": "https://www.bodypass.ch/etablissements/hotel-spa-le-national/",
-    "canton": "Valais",
-    "visites": 286,
+    "etab_name": "EUPHORIA HAIR & BEAUTY STUDIO",
+    "etab_slug": "euphoria-beauty-studio",
+    "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/euphoria-beauty-studio.jpg",
+    "etab_url_public": "https://www.bodypass.ch/etablissements/euphoria-beauty-studio/",
+    "canton": "Genève",
+    "visites": 273,
     "note": "4.5/5",
-    "blurb": "L'Hôtel National Resort à Champéry. Un spa où pierre, bois et eau habitent le lieu, soins ComfortZone et la montagne comme cadre du voyage sensoriel.",
-    "date_iso": "2026-10-23",
-    "date_pretty": "le 23 octobre"
+    "blurb": "Le temple Euphoria. Raffinement et douceur dans un lieu où l'on s'abandonne à l'instant.",
+    "date_iso": "2026-11-26",
+    "date_pretty": "le 26 novembre"
   },
   "top_category": "Soins Hommes",
   "top_canton": "Genève",
   "suggestions": [
+    {
+      "etab_name": "19th AVENUE - Versonnex",
+      "etab_slug": "versonnex",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/versonnex.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/versonnex/",
+      "canton": "Genève",
+      "visites": 52,
+      "note": "5/5",
+      "blurb": "19th Avenue, ligne genevoise imaginée par Pascale Combettes et Andreas Gleichweit en 2001. Quatre salons et quatre équipes : coloristes spécialisés, lissage, extensions et botox capillaire.",
+      "reason": "Nous pensons que vous allez aimer"
+    },
     {
       "etab_name": "CLINIQUE LA JOUVENCE GENÈVE",
       "etab_slug": "clinique-la-jouvence-geneve",
       "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/clinique-la-jouvence-geneve.jpg",
       "etab_url_public": "https://www.bodypass.ch/etablissements/clinique-la-jouvence-geneve/",
       "canton": "Genève",
-      "visites": 15,
+      "visites": 21,
       "note": "5/5",
       "blurb": "La Clinique La Jouvence à Genève. Approche personnalisée selon chaque type de peau, conseils sur-mesure : la médecine esthétique à l'écoute.",
-      "reason": "Nous pensons que vous allez aimer"
-    },
-    {
-      "etab_name": "FLEUR D’EPIDERME",
-      "etab_slug": "fleur-depiderme",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/fleur-depiderme.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/fleur-depiderme/",
-      "canton": "Genève",
-      "visites": 134,
-      "note": "5/5",
-      "blurb": "La maison de beauté A Fleur d'Épiderme, spécialiste soins de la peau et épilation définitive. Technicité médicale et douceur esthétique, sans compromis sur le résultat.",
       "reason": "À découvrir dans le canton de Genève"
     },
     {
@@ -44,7 +44,7 @@
       "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/boutique-skin-spa-clarins-vevey.jpg",
       "etab_url_public": "https://www.bodypass.ch/etablissements/boutique-skin-spa-clarins-vevey/",
       "canton": null,
-      "visites": 4,
+      "visites": 18,
       "note": "5/5",
       "blurb": null,
       "reason": "Nouveau partenaire du réseau"
