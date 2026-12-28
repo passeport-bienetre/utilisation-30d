@@ -2,16 +2,16 @@
   "carte": "37911",
   "name": "Mena",
   "last_visit": {
-    "etab_name": "Thai Corner",
-    "etab_slug": "thai-corner-3",
-    "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/thai-corner-3.jpg",
-    "etab_url_public": "https://www.bodypass.ch/etablissements/thai-corner-3/",
+    "etab_name": "LE CENTRE GENÈVE BY CHARLINE",
+    "etab_slug": "le-centre-geneve-by-charline",
+    "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/le-centre-geneve-by-charline.jpg",
+    "etab_url_public": "https://www.bodypass.ch/etablissements/le-centre-geneve-by-charline/",
     "canton": "Genève",
-    "visites": 879,
-    "note": "4.5/5",
-    "blurb": "Thai Corner à Plainpalais. Décor thaï traditionnel et contemporain, masseuses formées aux meilleures écoles dont le Wat Pho : le massage comme art de vivre.",
-    "date_iso": "2026-10-23",
-    "date_pretty": "le 23 octobre"
+    "visites": 174,
+    "note": "5/5",
+    "blurb": "Le Centre Genève by Charline. Soins corps, esthétique, thérapies douces et accompagnement émotionnel sous un même toit, pour une beauté pensée comme équilibre intérieur.",
+    "date_iso": "2026-11-28",
+    "date_pretty": "le 28 novembre"
   },
   "top_category": "Massage",
   "top_canton": "Genève",
@@ -33,7 +33,7 @@
       "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/hotel-intercontinental-spa-5-mondes.jpg",
       "etab_url_public": "https://www.bodypass.ch/etablissements/hotel-intercontinental-spa-5-mondes/",
       "canton": "Genève",
-      "visites": 467,
+      "visites": 492,
       "note": "5/5",
       "blurb": "Au cœur de Genève, l'adresse urbaine signée Cinq Mondes. Rituels d'ailleurs et piscine au 30e étage pour une pause hors du monde.",
       "reason": "À découvrir dans le canton de Genève"
@@ -44,7 +44,7 @@
       "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/boutique-skin-spa-clarins-vevey.jpg",
       "etab_url_public": "https://www.bodypass.ch/etablissements/boutique-skin-spa-clarins-vevey/",
       "canton": null,
-      "visites": 4,
+      "visites": 18,
       "note": "5/5",
       "blurb": null,
       "reason": "Nouveau partenaire du réseau"
