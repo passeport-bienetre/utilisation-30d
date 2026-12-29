@@ -1,0 +1,53 @@
+{
+  "carte": "35324",
+  "name": "Sophie",
+  "last_visit": {
+    "etab_name": "Experimental Chalet",
+    "etab_slug": "experimental-chalet",
+    "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/experimental-chalet.jpg",
+    "etab_url_public": "https://www.bodypass.ch/etablissements/experimental-chalet/",
+    "canton": "Valais",
+    "visites": 113,
+    "note": "4.5/5",
+    "blurb": "Le premier spa de l'Experimental Group à Verbier, en collaboration avec Biologique Recherche. 3 cabines, hammam, sauna, jacuzzi et bain froid au premier étage : la pointe parisienne au cœur des Alpes.",
+    "date_iso": "2026-11-29",
+    "date_pretty": "le 29 novembre"
+  },
+  "top_category": "Soins Bio",
+  "top_canton": "Valais",
+  "suggestions": [
+    {
+      "etab_name": "SPA DES BISSES 4 VALLÉES",
+      "etab_slug": "spa-hotel-nendaz-4-vallees",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/spa-hotel-nendaz-4-vallees.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/spa-hotel-nendaz-4-vallees/",
+      "canton": "Valais",
+      "visites": 54,
+      "note": null,
+      "blurb": null,
+      "reason": "Nous pensons que vous allez aimer"
+    },
+    {
+      "etab_name": "Bhumi",
+      "etab_slug": "biotonique-institut",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/biotonique-institut.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/biotonique-institut/",
+      "canton": "Vaud",
+      "visites": 322,
+      "note": "5/5",
+      "blurb": "L'institut Bhumi mise sur la cosmétique naturelle et artisanale. Soins bio, ingrédients sourcés, atmosphère lumineuse : la beauté en mode conscient.",
+      "reason": "À découvrir dans le canton de Vaud"
+    },
+    {
+      "etab_name": "CLARINS BOUTIQUE & SKIN SPA VEVEY",
+      "etab_slug": "boutique-skin-spa-clarins-vevey",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/boutique-skin-spa-clarins-vevey.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/boutique-skin-spa-clarins-vevey/",
+      "canton": null,
+      "visites": 20,
+      "note": "5/5",
+      "blurb": null,
+      "reason": "Nouveau partenaire du réseau"
+    }
+  ]
+}
