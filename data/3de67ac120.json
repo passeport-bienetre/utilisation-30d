@@ -2,40 +2,40 @@
   "carte": "39890",
   "name": "PASCALE",
   "last_visit": {
-    "etab_name": "MAISON DU TEMPS",
-    "etab_slug": "maison-du-temps",
-    "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/maison-du-temps.jpg",
-    "etab_url_public": "https://www.bodypass.ch/etablissements/maison-du-temps/",
+    "etab_name": "Sawatdee Delices",
+    "etab_slug": "sawatdee-delices",
+    "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/sawatdee-delices.jpg",
+    "etab_url_public": "https://www.bodypass.ch/etablissements/sawatdee-delices/",
     "canton": "Genève",
-    "visites": 77,
-    "note": "5/5",
-    "blurb": null,
-    "date_iso": "2026-10-30",
-    "date_pretty": "le 30 octobre"
+    "visites": 505,
+    "note": "4.5/5",
+    "blurb": "Sawatdee Délices, le massage thaï traditionnel. Cadre unique et reposant pour la thérapie naturelle qui relâche tensions et circulation.",
+    "date_iso": "2026-11-30",
+    "date_pretty": "le 30 novembre"
   },
   "top_category": "Soins Hommes",
   "top_canton": "Genève",
   "suggestions": [
+    {
+      "etab_name": "19th AVENUE - Versonnex",
+      "etab_slug": "versonnex",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/versonnex.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/versonnex/",
+      "canton": "Genève",
+      "visites": 52,
+      "note": "5/5",
+      "blurb": "19th Avenue, ligne genevoise imaginée par Pascale Combettes et Andreas Gleichweit en 2001. Quatre salons et quatre équipes : coloristes spécialisés, lissage, extensions et botox capillaire.",
+      "reason": "Nous pensons que vous allez aimer"
+    },
     {
       "etab_name": "CLINIQUE LA JOUVENCE GENÈVE",
       "etab_slug": "clinique-la-jouvence-geneve",
       "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/clinique-la-jouvence-geneve.jpg",
       "etab_url_public": "https://www.bodypass.ch/etablissements/clinique-la-jouvence-geneve/",
       "canton": "Genève",
-      "visites": 17,
+      "visites": 21,
       "note": "5/5",
       "blurb": "La Clinique La Jouvence à Genève. Approche personnalisée selon chaque type de peau, conseils sur-mesure : la médecine esthétique à l'écoute.",
-      "reason": "Nous pensons que vous allez aimer"
-    },
-    {
-      "etab_name": "FLEUR D’EPIDERME",
-      "etab_slug": "fleur-depiderme",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/fleur-depiderme.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/fleur-depiderme/",
-      "canton": "Genève",
-      "visites": 135,
-      "note": "5/5",
-      "blurb": "La maison de beauté A Fleur d'Épiderme, spécialiste soins de la peau et épilation définitive. Technicité médicale et douceur esthétique, sans compromis sur le résultat.",
       "reason": "À découvrir dans le canton de Genève"
     },
     {
@@ -44,7 +44,7 @@
       "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/boutique-skin-spa-clarins-vevey.jpg",
       "etab_url_public": "https://www.bodypass.ch/etablissements/boutique-skin-spa-clarins-vevey/",
       "canton": null,
-      "visites": 8,
+      "visites": 20,
       "note": "5/5",
       "blurb": null,
       "reason": "Nouveau partenaire du réseau"
