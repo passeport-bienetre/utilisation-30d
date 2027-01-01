@@ -2,16 +2,16 @@
   "carte": "37121",
   "name": "Céline",
   "last_visit": {
-    "etab_name": "Maison Perle",
-    "etab_slug": "maison-perle",
-    "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/maison-perle.jpg",
-    "etab_url_public": "https://www.bodypass.ch/etablissements/maison-perle/",
+    "etab_name": "Institut Osmose",
+    "etab_slug": "institut-osmose",
+    "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/institut-osmose.jpg",
+    "etab_url_public": "https://www.bodypass.ch/etablissements/institut-osmose/",
     "canton": "Vaud",
-    "visites": 225,
+    "visites": 231,
     "note": "5/5",
-    "blurb": "Maison Perle à Crissier, entièrement rénovée. Fatma propose des soins exigeants : Microblading, plasma, laser, avec la maîtrise technique au service du résultat.",
-    "date_iso": "2026-10-21",
-    "date_pretty": "le 21 octobre"
+    "blurb": "L'Institut Osmose à Gland, fondé par Morgane et Cécile après plusieurs années en spas 4 et 5 étoiles. Massages du monde et soins visage l'Alpage Suisse, la botanique alpine en cabine.",
+    "date_iso": "2026-12-02",
+    "date_pretty": "le 2 décembre"
   },
   "top_category": "Lausanne région",
   "top_canton": "Vaud",
@@ -22,7 +22,7 @@
       "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/1er-acte-coiffure.jpg",
       "etab_url_public": "https://www.bodypass.ch/etablissements/1er-acte-coiffure/",
       "canton": "Vaud",
-      "visites": 756,
+      "visites": 770,
       "note": "5/5",
       "blurb": "Au cœur de Lausanne, le salon contemporain de Roberto et son équipe joue la tendance, le savoir-faire et le conseil sur-mesure, entre détente et identité.",
       "reason": "Nous pensons que vous allez aimer"
@@ -33,7 +33,7 @@
       "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/atmosphair.jpg",
       "etab_url_public": "https://www.bodypass.ch/etablissements/atmosphair/",
       "canton": "Vaud",
-      "visites": 186,
+      "visites": 188,
       "note": "5/5",
       "blurb": "Le salon de Pully, calme et lumineux entre verdure et coteaux. Conseil personnalisé femmes et hommes, équipe en formation continue : la technique discrète.",
       "reason": "À découvrir dans le canton de Vaud"
@@ -44,7 +44,7 @@
       "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/boutique-skin-spa-clarins-vevey.jpg",
       "etab_url_public": "https://www.bodypass.ch/etablissements/boutique-skin-spa-clarins-vevey/",
       "canton": null,
-      "visites": 4,
+      "visites": 22,
       "note": "5/5",
       "blurb": null,
       "reason": "Nouveau partenaire du réseau"
